@@ -1,7 +1,7 @@
 # Gelecek Bilimde — Görsel Dil ve Marka Tasarım Kılavuzu
 
 **YouTube Kapakları, Canlı Yayınlar (StreamYard), Sunumlar ve Sosyal Medya İçin Standart Tasarım Rehberi**  
-*Sürüm 1.2 · Aralık 2026 · Depo: [GitHub](https://github.com/gelecekbilimde/gb-gorsel-dili) · [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili)*
+*Sürüm 1.3 · Aralık 2026 · Depo: [GitHub](https://github.com/gelecekbilimde/gb-gorsel-dili) · [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili)*
 
 ![Gelecek Bilimde Renk Kartelası ve Logo Sistemi](assets/gb_gorsel_dil_renk_kartelasi.png)
 
@@ -29,15 +29,32 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 | **Buz Beyazı** | `#F1F8F9` | `241, 248, 249` | Koyu zemin üzerindeki ana başlık ve gövde metinleri |
 | **Yumuşak Turkuaz Gri** | `#9EC4C9` | `158, 196, 201` | Alt başlıklar, tarih bilgileri, altbilgi ve ikincil açıklamalar |
 
-### 2.2 Yayın ve Seri Vurgu Renkleri
+### 2.2 Seri Bazlı Renk Kodlaması (12 Ana Format)
 
-| Vurgu Rengi | HEX Kodu | Seri / Kullanım Alanı |
+Gönderilen orijinal seri renk tablosu esas alınmıştır. HEX kodları, ilgili tonları dijital tasarımda tutarlı uygulamak için belirlenen standart referans değerleridir:
+
+| Format | Ton | Referans HEX Kodu |
 | :--- | :--- | :--- |
-| **Z Raporu Altını** | `#F4D06F` | Ortak yayınlar ve özel etkinlik başlıkları |
-| **Canlı Yayın Kırmızısı** | `#B91C1C` | `CANLI YAYIN` rozetleri ve *Bilim mi Kurgu mu?* serisi |
-| **Uzay Moru** | `#7C3AED` | *Uzay Gündemi* serisi ve derin uzay odaklı özel içerikler |
-| **Bilim Mavisi** | `#0EA5E9` | *Teknoloji ve Bilim Notları* serisi ve teknik analizler |
-| **Mühendislik Turuncusu** | `#F97316` | *Uzay ve Ötesi* ile *Mühendislik Sohbetleri* serileri |
+| **Teknoloji ve Bilim Notları** | Mavi | `#0EA5E9` |
+| **Uzay Gündemi** | Mor | `#7C3AED` |
+| **Uzay ve Ötesi** | Turuncu | `#F97316` |
+| **Bilim Diyalog** | Krem ve bordo | `#F5EBD8` / `#7A1F33` |
+| **Ünlü Bilim** | Pembe | `#EC4899` |
+| **Mühendislik Sohbetleri** | Sarı ve siyah | `#EAB308` / `#171717` |
+| **Kim Bu?** | Altın ve sepya | `#D4A24C` / `#5C3D2E` |
+| **5 Dakikada Bilim** | Marka yeşili | `#00B73B` |
+| **Bilim mi? Kurgu mu?** | Sinema kırmızısı | `#B91C1C` |
+| **Yayın Kesitleri** | Siyah-beyaz ve yeşil | `#111827` / `#E5E7EB` / `#00B73B` |
+| **Kariyer Yayınları** | Çivit mavisi | `#3730A3` |
+| **İklim, Enerji ve Çevre** | Deniz yeşili ve kum | `#0F766E` / `#D6B88A` |
+
+### 2.3 Ek Seriler (Mevcut Kapak Arşivinden)
+
+| Seri | Ton | Referans HEX Kodu | Görsel Stil Notu |
+| :--- | :--- | :--- | :--- |
+| **Site Yazıları** | Marka yeşili / petrol | `#00B73B` / `#051B20` | Koyu petrol zemin, yeşil rozet ve parlak zümrüt illüstrasyon |
+| **Kadının Mahrem Öyküsü** | Bordo ve gül kurusu | `#703040` / `#B06060` | Bordo/mürdüm ve gül kurusu tonlar, krem/altın kağıt-kesim illüstrasyon |
+| **Bağımsız Videolar** | Zümrüt yeşili / petrol | `#004050` / `#00A040` | Petrol-yeşil taban ve yüksek kontrastlı zümrüt vurgular |
 
 ## 3. Logo Kullanım Rehberi
 
@@ -54,9 +71,9 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 
 | Rol | Önerilen Yazı Tipi | Ağırlık | Kullanım Notu |
 | :--- | :--- | :--- | :--- |
-| **Ana Başlık (Kapak & Slayt)** | Noto Sans / Montserrat / Calibri | Bold / ExtraBold | Kısa, vurucu, en fazla 2–3 satır; anahtar kelimeler `#22C55E` veya `#F4D06F` ile vurgulanır |
+| **Ana Başlık (Kapak & Slayt)** | Barlow Condensed / Noto Sans / Montserrat | Bold / ExtraBold | Kısa, vurucu, en fazla 2–3 satır; anahtar kelimeler seri rengiyle vurgulanır |
 | **Alt Başlık ve Gövde Metni** | Noto Sans / Calibri | Regular / Medium | Rahat satır aralığı, yüksek kontrastlı Buz Beyazı (`#F1F8F9`) |
-| **Seri Rozeti ve Üst Etiket** | Noto Sans / Calibri | Bold (Büyük Harf) | Hafif harf aralıklı, yuvarlatılmış yeşil veya kırmızı hap rozet içinde |
+| **Seri Rozeti ve Üst Etiket** | Noto Sans / Calibri | Bold (Büyük Harf) | Hafif harf aralıklı, serinin kendi renginde yuvarlatılmış rozet içinde |
 | **Sayısal Veriler ve İstatistikler** | Noto Sans / Calibri | Bold | Büyük puntolu, kısa etiketli vurgu rakamları |
 
 > **Türkçe Karakter Kuralı:** Kullanılan tüm yazı tiplerinde Türkçe karakterlerin (`İ, ı, Ş, ş, Ğ, ğ, Ü, ü, Ö, ö, Ç, ç`) eksiksiz ve kalınlık farkı olmadan desteklenmesi zorunludur. Tırnaklı (serif) yazı tipleri marka bütünlüğü gereği kullanılmaz.
@@ -70,15 +87,15 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 | **01** | **Site Yazıları** | [01_site_yazilari_bagirsaklar.jpg](assets/thumbnails/01_site_yazilari_bagirsaklar.jpg) | Koyu petrol zemin, sol üst yeşil rozet, merkezde parlak zümrüt illüstrasyon, sağ üstte GB logosu |
 | **02** | **Uzay ve Ötesi** | [06_uzay_ve_otesi_03_artemis_ii.jpg](assets/thumbnails/06_uzay_ve_otesi_03_artemis_ii.jpg) | Sıcak koyu zemin, turuncu teknik yörünge çizimleri, kesit roket ve çift sunucu portresi |
 | **03** | **Özel Canlı Yayın** | [03_canli_yayin_roman_teleskobu.jpg](assets/thumbnails/03_canli_yayin_roman_teleskobu.jpg) | Kolaj/kesit fotoğraf kartları, yüksek kontrastlı büyük tipografi, sağda konuk portresi |
-| **04** | **Bilim mi Kurgu mu?** | [04_bilim_mi_kurgu_mu_kurtulus_projesi.jpg](assets/thumbnails/04_bilim_mi_kurgu_mu_kurtulus_projesi.jpg) | Sinema kırmızısı vurgu, üçlü konuk kesimi, koyu ızgara arka plan, çift logo (seri + GB) |
+| **04** | **Bilim mi? Kurgu mu?** | [04_bilim_mi_kurgu_mu_kurtulus_projesi.jpg](assets/thumbnails/04_bilim_mi_kurgu_mu_kurtulus_projesi.jpg) | Sinema kırmızısı vurgu, üçlü konuk kesimi, koyu ızgara arka plan, çift logo (seri + GB) |
 | **05** | **Uzay Gündemi** | [05_uzay_gundemi_10_gokyuzu.jpg](assets/thumbnails/05_uzay_gundemi_10_gokyuzu.jpg) | Yıldız haritası dokusu, dairesel gökyüzü penceresi, yeşil başlık vurgusu, ortak kanal logosu |
 | **06** | **StreamYard Yayın Arka Planı (Uzay ve Ötesi)** | [uzay_ve_otesi_streamyard_bg.jpg](assets/streamyard/uzay_ve_otesi_streamyard_bg.jpg) | Koyu mavi-petrol teknik blueprint ızgarası, katmanlı kağıt-kesim roket/Dünya illüstrasyonu, yeşil teknik vektör çizgileri ve sağ üst çift logo |
 
 ## 6. Format Bazlı Uygulama Standartları
 
 ### 6.1 YouTube Kapakları (`1920 × 1080` / `1280 × 720`, 16:9)
-- Sol üst köşede yuvarlatılmış yeşil (veya seriye özel renkli) kategori rozeti yer alır.
-- Sol/orta alanda en fazla 3 satırlık dev başlık kullanılır; başlığın anahtar satırı GB Yeşili veya Altın ile vurgulanır.
+- Sol üst köşede yuvarlatılmış, **seriye özel renk kodlu** kategori rozeti yer alır.
+- Sol/orta alanda en fazla 3 satırlık dev başlık kullanılır; başlığın anahtar satırı seri vurgu rengiyle öne çıkarılır.
 - Sağ alt köşe YouTube süre etiketi tarafından kapandığı için kritik metin veya logo bu bölgeye yerleştirilmez.
 
 ### 6.2 StreamYard Canlı Yayın Arka Planları (`1920 × 1080`, 16:9)
@@ -97,6 +114,7 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 
 ## 7. Yayın Öncesi Hızlı Kalite Kontrol Listesi
 
+- [ ] Seri rengi **Bölüm 2.2**’deki 12 format tablosuyla (veya ek seriler tablosuyla) birebir uyumlu mu?
 - [ ] Logo en-boy oranı (`809:742`) korunmuş mu ve güvenli köşe boşluğu bırakılmış mı?
 - [ ] Başlık mobilde küçük önizleme boyutunda 2 saniyede okunabiliyor mu?
 - [ ] Tüm Türkçe karakterler (`İ, Ş, Ğ, Ü, Ö, Ç`) bozulmadan ve doğru kalınlıkta görünüyor mu?
