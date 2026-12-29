@@ -109,3 +109,4 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 
 Bu depo GitHub (`main` dalı) üzerinden güncellendiğinde `.github/workflows/sync-codefloe.yml` iş akışı değişikliği otomatik olarak [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili.git) deposuna yansıtır (`CODEFLOE_USER` ve `CODEFLOE_TOKEN` GitHub Secrets tanımlı olmalıdır).
 # gb-gorsel-dili
+# gb-gorsel-dili
