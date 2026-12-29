@@ -1,7 +1,7 @@
 # Gelecek Bilimde — Görsel Dil ve Marka Tasarım Kılavuzu
 
 **YouTube Kapakları, Canlı Yayınlar (StreamYard), Sunumlar ve Sosyal Medya İçin Standart Tasarım Rehberi**  
-*Sürüm 1.2 · Aralık 2026 · Depo: [GitHub](https://github.com/gelecekbilimde/gb-gorsel-dili) · [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili.git)*
+*Sürüm 1.2 · Aralık 2026 · Depo: [GitHub](https://github.com/gelecekbilimde/gb-gorsel-dili) · [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili)*
 
 ![Gelecek Bilimde Renk Kartelası ve Logo Sistemi](assets/gb_gorsel_dil_renk_kartelasi.png)
 
@@ -23,9 +23,9 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 | **Kozmik Petrol** | `#051B20` | `5, 27, 32` | Ana koyu arka plan, kapak ve yayın zemini |
 | **Gece Petrolü** | `#041419` | `4, 20, 25` | Kapak ve kapanış slaytı derin zemini, üst-alt yayın bantları |
 | **Derin Zümrüt** | `#0D2E36` | `13, 46, 54` | Kart, panel, tablo satırı ve bilgi kutusu zemini |
-| **GB Yeşili** | `#16A34A` | `22, 163, 74` | Seri rozetleri, butonlar, numaralı etiketler ve ana marka vurgusu |
+| **GB Yeşili** | `#00B73B` | `0, 183, 59` | Seri rozetleri, butonlar, numaralı etiketler ve ana marka vurgusu |
 | **Parlak Zümrüt** | `#22C55E` | `34, 197, 94` | Koyu zemin üzerinde anahtar kelime vurgusu, ayırıcı çizgiler ve veri rakamları |
-| **Okyanus Mavisi** | `#026C8A` | `2, 108, 138` | Logo çekirdek mavisi ve ikincil bilimsel grafik vurgusu |
+| **GB Mavisi** | `#096882` | `9, 104, 130` | Logo çekirdek mavisi ve ikincil bilimsel grafik vurgusu |
 | **Buz Beyazı** | `#F1F8F9` | `241, 248, 249` | Koyu zemin üzerindeki ana başlık ve gövde metinleri |
 | **Yumuşak Turkuaz Gri** | `#9EC4C9` | `158, 196, 201` | Alt başlıklar, tarih bilgileri, altbilgi ve ikincil açıklamalar |
 
@@ -85,7 +85,7 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 
 ![Uzay ve Ötesi StreamYard Yayın Arka Planı](assets/streamyard/uzay_ve_otesi_streamyard_bg.jpg)
 
-- **Referans Şablon (`assets/streamyard/uzay_ve_otesi_streamyard_bg.jpg`):** Koyu petrol-lacivert teknik blueprint ızgarası, katmanlı kağıt-kesim (paper-cut) Dünya ve roket illüstrasyonu, GB yeşili (`#22C55E`) teknik ölçü/yörünge vektörleri, sol üstte program başlığı ve sağ üstte Gelecek Bilimde (+ ortak kanal) logosu.
+- **Referans Şablon (`assets/streamyard/uzay_ve_otesi_streamyard_bg.jpg`):** Koyu petrol-lacivert teknik blueprint ızgarası, katmanlı kağıt-kesim (paper-cut) Dünya ve roket illüstrasyonu, GB yeşili (`#00B73B`) teknik ölçü/yörünge vektörleri, sol üstte program başlığı ve sağ üstte Gelecek Bilimde (+ ortak kanal) logosu.
 - Konuk kamera kutuları arka planın üstüne yerleştiğinde üst-alt ve yan kenarlardaki teknik ızgara, başlık ve logolar net biçimde görünmeye devam eder.
 
 ### 6.3 Canlı Yayın ve Eğitim Sunumları (16:9 PowerPoint ve PDF)
@@ -107,6 +107,4 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 
 ## 8. Depo Yapısı ve Otomatik Codefloe Senkronizasyonu
 
-Bu depo GitHub (`main` dalı) üzerinden güncellendiğinde `.github/workflows/sync-codefloe.yml` iş akışı değişikliği otomatik olarak [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili.git) deposuna yansıtır (`CODEFLOE_USER` ve `CODEFLOE_TOKEN` GitHub Secrets tanımlı olmalıdır).
-# gb-gorsel-dili
-# gb-gorsel-dili
+Bu depo GitHub (`main` dalı) üzerinden güncellendiğinde `.github/workflows/sync-codefloe.yml` iş akışı değişikliği otomatik olarak [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili) deposuna yansıtır (`CODEFLOE_USER` ve `CODEFLOE_TOKEN` GitHub Secrets tanımlı olmalıdır).
