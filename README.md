@@ -52,9 +52,9 @@ Gönderilen orijinal seri renk tablosu esas alınmıştır. HEX kodları, ilgili
 
 | Seri | Ton | Referans HEX Kodu | Görsel Stil Notu |
 | :--- | :--- | :--- | :--- |
-| **Site Yazıları** | Marka yeşili / petrol | `#00B73B` / `#051B20` | Koyu petrol zemin, yeşil rozet ve parlak zümrüt illüstrasyon |
+| **Site Yazıları** | GB Yeşili / GB Mavisi | `#00B73B` / `#096882` | GB Yeşili rozet, GB Mavisi ve parlak zümrüt vurgulu illüstrasyon |
 | **Kadının Mahrem Öyküsü** | Bordo ve gül kurusu | `#703040` / `#B06060` | Bordo/mürdüm ve gül kurusu tonlar, krem/altın kağıt-kesim illüstrasyon |
-| **Bağımsız Videolar** | Zümrüt yeşili / petrol | `#004050` / `#00A040` | Petrol-yeşil taban ve yüksek kontrastlı zümrüt vurgular |
+| **Bağımsız Videolar** | GB Yeşili / GB Mavisi | `#00B73B` / `#096882` | GB Yeşili ve GB Mavisi marka renkleriyle yüksek kontrastlı vurgular |
 
 ## 3. Logo Kullanım Rehberi
 
