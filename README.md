@@ -108,3 +108,7 @@ Gelecek Bilimde’nin görsel dili, bilimsel güvenilirliği modern dijital yay�
 ## 8. Depo Yapısı ve Otomatik Codefloe Senkronizasyonu
 
 Bu depo GitHub (`main` dalı) üzerinden güncellendiğinde `.github/workflows/sync-codefloe.yml` iş akışı değişikliği otomatik olarak [Codefloe](https://codefloe.com/gelecekbilimde/gb-gorsel-dili) deposuna yansıtır (`CODEFLOE_USER` ve `CODEFLOE_TOKEN` GitHub Secrets tanımlı olmalıdır).
+
+## 9. Lisans
+
+Bu kılavuz ve içerdiği görsel materyaller [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE) lisansı altında sunulmaktadır.
